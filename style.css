@@ -122,3 +122,17 @@ dialog.gcash-dialog[open]{display:block}
 .brand-copy{min-width:0}
 @media(max-width:640px){.brand-heading{gap:10px}.app-brand-logo{width:58px;height:58px;border-radius:13px}}
 @media(max-width:380px){.app-brand-logo{width:48px;height:48px}.brand-heading{gap:8px}}
+
+
+/* Paddle stack, reshuffle controls, and readable court text on light themes. */
+.queue-position{flex:none;min-width:24px;text-align:center;font-size:.66rem;font-weight:900;color:var(--lime)}
+.reset-button:disabled{opacity:.42;cursor:not-allowed}
+body[data-theme=lavender] .queue-position,body[data-theme=mint] .queue-position,body[data-theme=peach] .queue-position,body[data-theme=sky] .queue-position,body[data-theme=cream] .queue-position{color:#334155}
+body[data-theme=lavender] .court-state,body[data-theme=mint] .court-state,body[data-theme=peach] .court-state,body[data-theme=sky] .court-state,body[data-theme=cream] .court-state{color:#166534;background:#dcfce7}
+body[data-theme=lavender] .serve-button,body[data-theme=mint] .serve-button,body[data-theme=peach] .serve-button,body[data-theme=sky] .serve-button,body[data-theme=cream] .serve-button{color:#075985;background:#e0f2fe;border-color:#7dd3fc}
+body[data-theme=lavender] .serve-button.serve-2,body[data-theme=mint] .serve-button.serve-2,body[data-theme=peach] .serve-button.serve-2,body[data-theme=sky] .serve-button.serve-2,body[data-theme=cream] .serve-button.serve-2{color:#92400e;background:#fef3c7;border-color:#fbbf24}
+body[data-theme=lavender] .reset-button,body[data-theme=mint] .reset-button,body[data-theme=peach] .reset-button,body[data-theme=sky] .reset-button,body[data-theme=cream] .reset-button{color:#1e293b;background:#e2e8f0;border-color:#94a3b8}
+body[data-theme=lavender] .court-card[style*="background-image"],body[data-theme=mint] .court-card[style*="background-image"],body[data-theme=peach] .court-card[style*="background-image"],body[data-theme=sky] .court-card[style*="background-image"],body[data-theme=cream] .court-card[style*="background-image"]{color:#172033}
+body[data-theme=lavender] .team-box,body[data-theme=mint] .team-box,body[data-theme=peach] .team-box,body[data-theme=sky] .team-box,body[data-theme=cream] .team-box{color:#172033}
+body[data-theme=lavender] .win-button,body[data-theme=mint] .win-button,body[data-theme=peach] .win-button,body[data-theme=sky] .win-button,body[data-theme=cream] .win-button{color:#082f49}
+body[data-theme=lavender] .win-two,body[data-theme=mint] .win-two,body[data-theme=peach] .win-two,body[data-theme=sky] .win-two,body[data-theme=cream] .win-two{color:#422006}
